@@ -1,0 +1,281 @@
+/* styles.css - College Event Management System
+   Palette: ink #14213D, saffron #F4A300, paper #F2F5F9, line #E1E6EE */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap');
+
+html, body, [class*="st-"], .stApp {
+    font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+}
+
+.stApp {
+    background: #F2F5F9;
+}
+
+h1, h2, h3, .page-head h1, .ev-title, .login-title {
+    font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+    color: #14213D;
+}
+
+/* Hide Streamlit default chrome (keep header so sidebar toggle works) */
+#MainMenu, footer { visibility: hidden; }
+
+.block-container {
+    padding-top: 2rem;
+    max-width: 1000px;
+}
+
+/* ---------- Login ---------- */
+.login-title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 1.5rem 0 0.2rem 0;
+}
+
+.login-sub {
+    text-align: center;
+    color: #5B6577;
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Page header ---------- */
+.page-head {
+    border-left: 6px solid #F4A300;
+    padding: 0.2rem 0 0.2rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.page-head h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.page-head p {
+    margin: 0.2rem 0 0 0;
+    color: #5B6577;
+}
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] {
+    background: #14213D;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] div {
+    color: #E6EAF2;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #2C3A5C;
+}
+
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.4rem 0 0.8rem 0;
+}
+
+.user-box .avatar {
+    flex: 0 0 44px;
+    height: 44px;
+    line-height: 44px;
+    border-radius: 50%;
+    text-align: center;
+    background: #F4A300;
+    color: #14213D !important;
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.user-box .name {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #FFFFFF !important;
+}
+
+.user-box .role {
+    font-size: 0.85rem;
+    color: #AEB8CC !important;
+}
+
+/* ---------- Buttons ---------- */
+.stButton > button,
+.stFormSubmitButton > button,
+.stDownloadButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    border: 1px solid #14213D;
+    background: #14213D;
+    color: #FFFFFF;
+    padding: 0.45rem 1.1rem;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #F4A300;
+    border-color: #F4A300;
+    color: #14213D;
+}
+
+.stButton > button:focus-visible,
+.stFormSubmitButton > button:focus-visible {
+    outline: 3px solid #F4A300;
+    outline-offset: 2px;
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    background: transparent;
+    border: 1px solid #5B6B91;
+    color: #E6EAF2;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background: #F4A300;
+    border-color: #F4A300;
+    color: #14213D;
+}
+
+/* ---------- Inputs ---------- */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input,
+.stDateInput input,
+.stTimeInput input,
+div[data-baseweb="select"] > div {
+    border-radius: 8px;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #F4A300;
+    box-shadow: 0 0 0 1px #F4A300;
+}
+
+/* ---------- Tabs ---------- */
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #14213D;
+}
+
+.stTabs [data-baseweb="tab-highlight"] {
+    background-color: #F4A300;
+}
+
+/* ---------- Cards (st.container(border=True) and st.form) ---------- */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #FFFFFF;
+    border: 1px solid #E1E6EE;
+    border-radius: 14px;
+}
+
+/* ---------- Event card ---------- */
+.ev {
+    display: flex;
+    gap: 1.1rem;
+    align-items: flex-start;
+}
+
+.ev-date {
+    flex: 0 0 66px;
+    text-align: center;
+    background: #14213D;
+    border-radius: 12px;
+    padding: 0.55rem 0 0.5rem 0;
+}
+
+.ev-date .d {
+    color: #FFFFFF;
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1;
+    font-family: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+}
+
+.ev-date .m {
+    color: #F4A300;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 0.15rem;
+}
+
+.ev-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.ev-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0 0 0.4rem 0;
+}
+
+.ev-meta {
+    margin-bottom: 0.5rem;
+}
+
+.chip {
+    display: inline-block;
+    padding: 0.15rem 0.65rem;
+    margin: 0 0.4rem 0.3rem 0;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    background: #EEF1F6;
+    color: #3A4660;
+}
+
+.chip-cat {
+    background: #FDF0CF;
+    color: #7A5200;
+}
+
+.ev-desc {
+    color: #3F4859;
+    line-height: 1.55;
+    margin: 0.3rem 0 0.8rem 0;
+}
+
+.ev-extra {
+    color: #5B6577;
+    font-size: 0.88rem;
+    margin-top: 0.5rem;
+}
+
+/* Seats bar */
+.seats-track {
+    height: 8px;
+    background: #E8ECF3;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.seats-fill {
+    height: 100%;
+    background: #1F8A70;
+    border-radius: 999px;
+}
+
+.seats-fill.low { background: #F4A300; }
+.seats-fill.full { background: #C0392B; }
+
+.seats-label {
+    font-size: 0.85rem;
+    color: #5B6577;
+    margin-top: 0.3rem;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+    .ev { flex-direction: column; }
+    .ev-date { flex: none; width: 66px; }
+    .page-head h1 { font-size: 1.6rem; }
+}
